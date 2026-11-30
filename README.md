@@ -23,6 +23,20 @@
 - 通过 QueryString 传递商品 ID（`detail.aspx?id=1`）
 - `DetailsView` 展示商品完整信息
 
+## 界面预览
+
+### 用户登录（图形验证码）
+
+![用户登录](docs/screenshots/login.png)
+
+### 商品浏览与关键字检索
+
+![商品浏览](docs/screenshots/product-list.png)
+
+### 商品详情
+
+![商品详情](docs/screenshots/product-detail.png)
+
 ## 技术栈
 
 - ASP.NET WebForms / .NET Framework 4.0
